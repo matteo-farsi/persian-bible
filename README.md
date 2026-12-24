@@ -74,7 +74,7 @@
 | [unfoldingWord® Translation Notes](https://unfoldingword.org/utn) | فهم اصطلاح‌ها و جمله‌های سخت | CC BY-SA 4.0 |
 | ترجمهٔ قدیم فارسی (۱۸۹۵) | شکل آشنای اسم‌ها | Public Domain |
 
-<sub>در ساختن این ترجمه از هوش مصنوعی (Gemini و Claude) کمک گرفته شده است.</sub>
+<sub>در ساختن این ترجمه از هوش مصنوعی Claude کمک گرفته شده است.</sub>
 
 ---
 
@@ -106,6 +106,6 @@ manuscripts (e.g. Acts 8:37) and have a footnote. Section headings are not part 
 (CC BY 4.0) · World English Bible (Public Domain) · unfoldingWord® Translation Notes (CC BY-SA 4.0) · Persian Old
 Version 1895 (Public Domain).
 
-<sub>AI (Gemini and Claude) was used in making this translation.</sub>
+<sub>Claude AI was used in making this translation.</sub>
 
 </div>
