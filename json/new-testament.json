@@ -3,8 +3,7 @@
  "title_en": "Persian Bible, free translation in simple Persian — New Testament",
  "language": "fa",
  "version": "0.1",
- "license": "CC BY-SA 4.0",
- "credit": "Matteo",
+ "license": "CC0 1.0",
  "source": "https://github.com/matteo-farsi/persian-bible",
  "books": [
   {
