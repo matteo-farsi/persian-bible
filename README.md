@@ -3,8 +3,7 @@
 **ترجمهٔ آزاد و رایگان کتاب مقدس به فارسیِ ساده و امروزی.**
 هر کسی می‌تواند آن را بخواند، چاپ کند، در سایت یا اپ خودش بگذارد، یا از رویش کار تازه بسازد.
 
-> **الان چه چیزی آماده است؟** کل **عهد جدید**: ۲۷ کتاب، ۲۶۰ فصل، ۷٬۹۶۰ آیه.
-> عهد عتیق در حال ترجمه است و وقتی آماده شد، همین‌جا اضافه می‌شود.
+> **کل کتاب مقدس آماده است:** عهد عتیق و عهد جدید، ۶۶ کتاب، ۱۱۸۹ فصل، ۳۱٬۱۰۵ آیه.
 
 > زیرا خدا جهان را آن‌قدر محبت کرد که پسر یگانهٔ خود را داد، تا هر کس به او ایمان می‌آورد هلاک نشود، بلکه زندگی جاودان داشته باشد.
 > — یوحنا ۳:۱۶
@@ -15,12 +14,12 @@
 
 | اگر می‌خواهید… | این را بردارید |
 |---|---|
-| روی کامپیوتر بخوانید یا چاپ کنید | [**PDF**](book/new-testament-fa.pdf) |
-| روی گوشی یا کتاب‌خوان بخوانید | [**EPUB**](book/new-testament-fa.epub) |
+| روی کامپیوتر بخوانید یا چاپ کنید | **PDF**: [کل کتاب مقدس](book/bible-fa.pdf) · [فقط عهد جدید](book/new-testament-fa.pdf) |
+| روی گوشی یا کتاب‌خوان بخوانید | **EPUB**: [کل کتاب مقدس](book/bible-fa.epub) · [فقط عهد جدید](book/new-testament-fa.epub) |
 | در نرم‌افزارهای کتاب مقدس بگذارید | [**USFM**](usfm/) (یک فایل برای هر کتاب) |
-| در برنامه یا سایت خودتان به کار ببرید | [**JSON**](json/) (یک فایل برای هر کتاب، یا [همه با هم](json/new-testament.json)) |
+| در برنامه یا سایت خودتان به کار ببرید | [**JSON**](json/) (یک فایل برای هر کتاب، یا [همه با هم](json/bible.json)) |
 | در اکسل یا یک جدول باز کنید | [**CSV**](csv/) |
-| هر آیه در یک خط داشته باشید | [**TXT**](text/new-testament.txt) |
+| هر آیه در یک خط داشته باشید | [**TXT**](text/bible.txt) |
 
 همه با هم: دکمهٔ سبز **Code** بالای همین صفحه ← **Download ZIP**.
 
@@ -32,16 +31,17 @@
 
 ## اشتباه دیدید؟
 
-این نسخهٔ اول است و هنوز یک کارشناس کتاب مقدس آن را از اول تا آخر بازبینی نکرده. اگر جایی اشتباه یا جملهٔ نامفهومی دیدید،
+این ترجمه تازه است و هنوز یک کارشناس کتاب مقدس آن را از اول تا آخر بازبینی نکرده. اگر جایی اشتباه یا جملهٔ نامفهومی دیدید،
 لطفاً در **[Issues](https://github.com/matteo-farsi/persian-bible/issues)** بنویسید: کتاب، فصل و آیه، و این‌که چه چیزی بهتر است.
 
 ## برای برنامه‌نویس‌ها
 
 - همهٔ فایل‌ها UTF-8 هستند. فایل‌های CSV علامت BOM دارند تا اکسل فارسی را درست نشان دهد.
-- کد کتاب‌ها همان کدهای استاندارد USFM است (`MAT`، `MRK`، … `REV`) و شماره‌گذاری آیه‌ها مثل BSB (شماره‌گذاری انگلیسی).
-- « / » داخل متن یک آیه یعنی «خط تازه» در شعر (مثلاً لوقا ۱:۴۶).
+- کد کتاب‌ها همان کدهای استاندارد USFM است (`GEN`، `EXO`، … `REV`) و شماره‌گذاری آیه‌ها مثل BSB (شماره‌گذاری انگلیسی).
+- « / » داخل متن یک آیه یعنی «خط تازه» در شعر (مثلاً مزمور ۲۳).
 - آیه‌هایی که داخل [ ] هستند در قدیمی‌ترین دست‌نوشته‌ها نیامده‌اند (مثل اعمال ۸:۳۷) و پانویس دارند.
 - عنوان بخش‌ها (`headings`) جزو متن کتاب مقدس نیستند؛ برای راحتی خواندن اضافه شده‌اند.
+- عنوان مزمورها (`title`، مثل «مزمور داوود») جزو متن‌اند، ولی شمارهٔ آیه ندارند.
 
 ```json
 {
@@ -60,7 +60,8 @@
 | `csv/verses.csv` | `book, book_name, chapter, verse, text` |
 | `csv/headings.csv` | `book, chapter, before_verse, text` |
 | `csv/footnotes.csv` | `book, chapter, verse, text` |
-| `text/new-testament.txt` | `MAT 1:1 متن آیه` (هر آیه یک خط) |
+| `csv/titles.csv` | `book, chapter, text` (عنوان مزمورها) |
+| `text/bible.txt` | `GEN 1:1 متن آیه` (هر آیه یک خط) |
 
 ## منبع‌ها و قدردانی
 
@@ -85,22 +86,23 @@
 
 **A free Bible translation in simple, modern Persian (Farsi).**
 
-**Status:** the **New Testament is complete** (27 books, 260 chapters, 7,960 verses).
-The Old Testament is being translated and will be added here.
+**Status:** the **whole Bible is complete**, Old and New Testament (66 books, 1189 chapters, 31,105 verses).
 
-**Formats:** [PDF](book/new-testament-fa.pdf) · [EPUB](book/new-testament-fa.epub) · [USFM](usfm/) (Bible software) ·
-[JSON](json/) · [CSV](csv/) · [verse-per-line TXT](text/new-testament.txt). Everything: **Code → Download ZIP**.
+**Formats:** PDF ([whole Bible](book/bible-fa.pdf), [New Testament](book/new-testament-fa.pdf)) ·
+EPUB ([whole Bible](book/bible-fa.epub), [New Testament](book/new-testament-fa.epub)) · [USFM](usfm/) (Bible software) ·
+[JSON](json/) · [CSV](csv/) · [verse-per-line TXT](text/bible.txt). Everything: **Code → Download ZIP**.
 
 **License: [CC0](LICENSE), no rights reserved.** Use it for anything (copy, share, adapt, sell) without asking and
 without conditions; no credit is required. A link back to this page helps others find the latest version.
 
-**Base text:** the Berean Standard Bible, checked against the Hebrew and Greek. This is a first release and has not
+**Base text:** the Berean Standard Bible, checked against the Hebrew and Greek. This is a new translation and has not
 yet been fully reviewed by a Bible scholar. Please report mistakes in [Issues](https://github.com/matteo-farsi/persian-bible/issues) (book, chapter, verse,
 and what would be better).
 
 **For developers:** UTF-8 everywhere (the CSV files carry a BOM so Excel shows Persian correctly). USFM book codes,
 BSB (English) versification. A " / " inside a verse is a line break in poetry. Verses in [ ] are not in the oldest
-manuscripts (e.g. Acts 8:37) and have a footnote. Section headings are not part of the Bible text.
+manuscripts (e.g. Acts 8:37) and have a footnote. Section headings are not part of the Bible text;
+psalm titles (`title`) are, but have no verse number.
 
 **With thanks to:** Berean Standard Bible (Public Domain) · STEP Bible, Tyndale House, Cambridge, www.STEPBible.org
 (CC BY 4.0) · World English Bible (Public Domain) · unfoldingWord® Translation Notes (CC BY-SA 4.0) · Persian Old
